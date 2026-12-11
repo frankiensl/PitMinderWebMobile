@@ -41,3 +41,21 @@ h2 { font-size: 1.3rem; margin: 0 0 10px; }
 .features li { margin-bottom: 10px; }
 a { color: var(--gold); }
 footer { max-width: 720px; margin: 0 auto; padding: 20px; font-size: .85rem; opacity: .75; text-align: center; }
+
+/* Navigation */
+.nav { display: flex; justify-content: space-between; align-items: center; max-width: 960px; margin: 0 auto; padding: 14px 20px; }
+.nav .brand { font-weight: 700; text-decoration: none; color: var(--text); }
+.nav span a { margin-left: 18px; text-decoration: none; color: var(--text); opacity: .8; }
+.nav a[aria-current="page"] { color: var(--gold); opacity: 1; font-weight: 600; }
+
+/* Screenshots */
+.shots { display: flex; justify-content: center; gap: 16px; margin-top: 28px; flex-wrap: wrap; }
+.shots img { width: 220px; max-width: 30%; height: auto; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
+@media (max-width: 600px) { .shots img { max-width: 44%; } .shots img:nth-child(3) { display: none; } .hero h1 { font-size: 1.9rem; } }
+.watch { display: flex; align-items: center; gap: 20px; }
+.watch img { width: 120px; height: auto; border-radius: 20px; }
+
+/* Support FAQ */
+details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 8px 0 4px; }
